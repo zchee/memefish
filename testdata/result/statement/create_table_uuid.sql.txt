@@ -1,0 +1,50 @@
+--- create_table_uuid.sql
+CREATE TABLE uuid_types (
+  id UUID,
+) PRIMARY KEY (id)
+
+--- AST
+&ast.CreateTable{
+  Rparen:           37,
+  PrimaryKeyRparen: 54,
+  Name:             &ast.Path{
+    Idents: []*ast.Ident{
+      &ast.Ident{
+        NamePos: 13,
+        NameEnd: 23,
+        Name:    "uuid_types",
+      },
+    },
+  },
+  Columns: []*ast.ColumnDef{
+    &ast.ColumnDef{
+      Null: -1,
+      Key:  -1,
+      Name: &ast.Ident{
+        NamePos: 28,
+        NameEnd: 30,
+        Name:    "id",
+      },
+      Type: &ast.ScalarSchemaType{
+        NamePos: 31,
+        Name:    "UUID",
+      },
+      Hidden: -1,
+    },
+  },
+  PrimaryKeys: []*ast.IndexKey{
+    &ast.IndexKey{
+      DirPos: -1,
+      Name:   &ast.Ident{
+        NamePos: 52,
+        NameEnd: 54,
+        Name:    "id",
+      },
+    },
+  },
+}
+
+--- SQL
+CREATE TABLE uuid_types (
+  id UUID
+) PRIMARY KEY (id)

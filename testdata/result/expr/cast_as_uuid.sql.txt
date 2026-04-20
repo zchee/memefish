@@ -1,0 +1,19 @@
+--- cast_as_uuid.sql
+CAST('123e4567-e89b-12d3-a456-426614174000' AS UUID)
+
+--- AST
+&ast.CastExpr{
+  Rparen: 51,
+  Expr:   &ast.StringLiteral{
+    ValuePos: 5,
+    ValueEnd: 43,
+    Value:    "123e4567-e89b-12d3-a456-426614174000",
+  },
+  Type: &ast.SimpleType{
+    NamePos: 47,
+    Name:    "UUID",
+  },
+}
+
+--- SQL
+CAST("123e4567-e89b-12d3-a456-426614174000" AS UUID)

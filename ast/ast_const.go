@@ -120,6 +120,7 @@ const (
 	TimestampTypeName ScalarTypeName = "TIMESTAMP"
 	NumericTypeName   ScalarTypeName = "NUMERIC"
 	JSONTypeName      ScalarTypeName = "JSON"
+	UUIDTypeName      ScalarTypeName = "UUID"
 	TokenListTypeName ScalarTypeName = "TOKENLIST"
 	IntervalTypeName  ScalarTypeName = "INTERVAL"
 )

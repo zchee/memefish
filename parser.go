@@ -2737,6 +2737,7 @@ var simpleTypes = []string{
 	"STRING",
 	"BYTES",
 	"JSON",
+	"UUID",
 	"TOKENLIST",
 	"INTERVAL",
 }
@@ -5483,6 +5484,7 @@ var scalarSchemaTypes = []string{
 	"TIMESTAMP",
 	"NUMERIC",
 	"JSON",
+	"UUID",
 	"TOKENLIST",
 }
 

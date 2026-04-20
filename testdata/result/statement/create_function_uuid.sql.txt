@@ -1,0 +1,42 @@
+--- create_function_uuid.sql
+CREATE FUNCTION uuid_func(id UUID) RETURNS UUID AS (id)
+
+--- AST
+&ast.CreateFunction{
+  As:       48,
+  RparenAs: 54,
+  Name:     &ast.Path{
+    Idents: []*ast.Ident{
+      &ast.Ident{
+        NamePos: 16,
+        NameEnd: 25,
+        Name:    "uuid_func",
+      },
+    },
+  },
+  Params: []*ast.FunctionParam{
+    &ast.FunctionParam{
+      Name: &ast.Ident{
+        NamePos: 26,
+        NameEnd: 28,
+        Name:    "id",
+      },
+      Type: &ast.ScalarSchemaType{
+        NamePos: 29,
+        Name:    "UUID",
+      },
+    },
+  },
+  ReturnType: &ast.ScalarSchemaType{
+    NamePos: 43,
+    Name:    "UUID",
+  },
+  Definition: &ast.Ident{
+    NamePos: 52,
+    NameEnd: 54,
+    Name:    "id",
+  },
+}
+
+--- SQL
+CREATE FUNCTION uuid_func (id UUID) RETURNS UUID AS (id)

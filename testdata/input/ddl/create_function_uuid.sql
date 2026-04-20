@@ -1,0 +1,1 @@
+CREATE FUNCTION uuid_func(id UUID) RETURNS UUID AS (id)
